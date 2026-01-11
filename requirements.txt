@@ -1,0 +1,11 @@
+pip install fastapi uvicorn streamlit python-dotenv google-generativeai requests
+
+install these
+
+
+streamlit
+fastapi
+uvicorn
+python-dotenv
+google-genai
+requests
